@@ -1,0 +1,9 @@
+/* Main container */
+.transfer-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
